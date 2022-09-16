@@ -12,5 +12,5 @@ Server Rates:
 * Fame Rate x4
 
 Server Settings:
-AH Listing: No Limit
+* AH Listing: No Limit
 
